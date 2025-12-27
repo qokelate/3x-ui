@@ -30,17 +30,20 @@ func GetBinaryPath() string {
 
 // GetConfigPath returns the path to the Xray configuration file in the binary folder.
 func GetConfigPath() string {
-	return config.GetBinFolderPath() + "/config.json"
+	// by sma11case
+	return config.GetCWD() + "/config.json"
 }
 
 // GetGeositePath returns the path to the geosite data file used by Xray.
 func GetGeositePath() string {
-	return config.GetBinFolderPath() + "/geosite.dat"
+	// by sma11case
+	return config.GetCWD() + "/geosite.dat"
 }
 
 // GetGeoipPath returns the path to the geoip data file used by Xray.
 func GetGeoipPath() string {
-	return config.GetBinFolderPath() + "/geoip.dat"
+	// by sma11case
+	return config.GetCWD() + "/geoip.dat"
 }
 
 // GetIPLimitLogPath returns the path to the IP limit log file.
